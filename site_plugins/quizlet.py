@@ -24,6 +24,18 @@ class QuizletPlugin:
 
     UPLOAD_URL = "https://quizlet.com/study-guides/upload"
 
+    @staticmethod
+    def _trim_title_word_boundary(title: str, max_len: int) -> str:
+        clean = " ".join((title or "").split()).strip()
+        if max_len <= 0 or len(clean) <= max_len:
+            return clean
+        cut = clean[:max_len]
+        if " " in cut and clean[max_len : max_len + 1] not in ("", " "):
+            candidate = cut.rsplit(" ", 1)[0].rstrip(" -:&,|/")
+            if len(candidate) >= max_len // 2:
+                return candidate
+        return cut.rstrip()
+
     def ensure_logged_in(self, page, log: Callable[[str], None]) -> None:
         page.goto("https://quizlet.com/latest", wait_until="domcontentloaded", timeout=20000)
         time.sleep(1.5)
@@ -169,7 +181,7 @@ class QuizletPlugin:
                     title_ta = page.locator("textarea").first
                     title_ta.wait_for(state="visible", timeout=5000)
                     max_len = int(title_ta.get_attribute("maxlength") or "60")
-                    clean_title = item.title.strip()[:max_len]
+                    clean_title = self._trim_title_word_boundary(item.title, max_len)
                     title_ta.fill(clean_title)
                     title_ta.press("Enter")
                     time.sleep(1.5)

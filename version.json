@@ -1,9 +1,9 @@
 {
-  "version": "1.4.38",
-  "download_url": "https://github.com/techwithhussain/Auto-poster-releases/releases/download/v1.4.38/AutoPosterPro_Setup.exe",
-  "notes": "Added App Version, Last Seen, Device Info, Today/Total Post counters, Error Logging, and Admin Notice.",
-  "installer_url": "https://github.com/techwithhussain/Auto-poster-releases/releases/download/v1.4.38/AutoPosterPro_Setup.exe",
+  "version": "1.4.40",
+  "download_url": "https://github.com/techwithhussain/Auto-poster-releases/releases/download/v1.4.40/AutoPosterPro_Setup.exe",
+  "notes": "Teach Website v2 (ProBoards & Drupal PDF Templates + Smart Picker + Test 1 Post), exact multi-line PDF title extraction for Quizlet, clean no-.env installer, and remote-proxy safety fix.",
+  "installer_url": "https://github.com/techwithhussain/Auto-poster-releases/releases/download/v1.4.40/AutoPosterPro_Setup.exe",
   "force_update": false,
-  "installer_sha256": "54498625bf6f5b326d993ff13e8bf9f0f0264d99e0fcd19074a9975d4ef6e636",
+  "installer_sha256": "6219e0d5feddfde1f80bc51a1605c8f38ab6aa6ef399f2eead32e2c68bd8e04c",
   "zip_sha256": ""
 }

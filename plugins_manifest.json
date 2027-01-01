@@ -79,7 +79,7 @@
     },
     "quizlet.py": {
       "key": "quizlet",
-      "sha256": "5515f2526202b994a003571ff858459a1a36d18e7a516dabeeb92b6401a38dd6",
+      "sha256": "f0586edeeffe61902a30a6ec8fc26d8c10aef91034dc17132b4069a0f11eeac9",
       "url": "https://raw.githubusercontent.com/techwithhussain/Auto-poster-releases/main/site_plugins/quizlet.py"
     },
     "scribd.py": {
