@@ -1,9 +1,9 @@
 {
-  "version": "1.4.40",
-  "download_url": "https://github.com/techwithhussain/Auto-poster-releases/releases/download/v1.4.40/AutoPosterPro_Setup.exe",
-  "notes": "Teach Website v2 (ProBoards & Drupal PDF Templates + Smart Picker + Test 1 Post), exact multi-line PDF title extraction for Quizlet, clean no-.env installer, and remote-proxy safety fix.",
-  "installer_url": "https://github.com/techwithhussain/Auto-poster-releases/releases/download/v1.4.40/AutoPosterPro_Setup.exe",
+  "version": "1.4.41",
+  "download_url": "https://github.com/techwithhussain/Auto-poster-releases/releases/download/v1.4.41/AutoPosterPro_Setup.exe",
+  "notes": "Fixed exact inside-PDF title extraction for pdf-lib and out-of-order PDF streams (visual top-to-bottom sorting).",
+  "installer_url": "https://github.com/techwithhussain/Auto-poster-releases/releases/download/v1.4.41/AutoPosterPro_Setup.exe",
   "force_update": false,
-  "installer_sha256": "6219e0d5feddfde1f80bc51a1605c8f38ab6aa6ef399f2eead32e2c68bd8e04c",
+  "installer_sha256": "ac588d0a11afd87642e92bf717dc0566804728e792a12f70a4bc22323945f05e",
   "zip_sha256": ""
 }
